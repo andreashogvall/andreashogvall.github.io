@@ -1,10 +1,10 @@
 - name: Andreas Högvall
   nr: 17
   pos: Back
-  sm: 8
+  sm: 10
   utv: 0
-  goal: 1
-  ass: 12
+  goal: 5
+  ass: 13
 
 - name: Axel Holmström
   nr: 21
@@ -16,18 +16,18 @@
 
 - name: Fredrik Andersson
   pos: Forward
-  sm: 8
+  sm: 10
   utv: 0
-  goal: 14
-  ass: 19
+  goal: 18
+  ass: 21
 
 - name: Wilhelm Askebring
   nr: 84
   pos: Back
-  sm: 4
+  sm: 6
   utv: 0
-  goal: 3
-  ass: 5
+  goal: 4
+  ass: 8
 
 - name: Björn Järnankar
   pos: Back
@@ -46,10 +46,10 @@
 
 - name: Fredrik Stjerndorff
   pos: Back
-  sm: 6
+  sm: 8
   utv: 0
-  goal: 0
-  ass: 9
+  goal: 2
+  ass: 11
 
 - name: Jan Sonnevi
   pos: Forward
@@ -105,9 +105,9 @@
 
 - name: Viktor Wendel
   pos: Forward
-  sm: 8
+  sm: 10
   utv: 0
-  goal: 22
+  goal: 28
   ass: 7
 
 - name: Jesper Bruksner
@@ -140,8 +140,8 @@
 
 - name: Johan Segall
   pos: Forward
-  sm: 6
+  sm: 8
   utv: 0
-  goal: 12
-  ass: 14
+  goal: 17
+  ass: 22
 
